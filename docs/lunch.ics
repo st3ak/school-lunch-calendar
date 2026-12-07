@@ -7,81 +7,21 @@ X-WR-CALNAME:WolfLakeElementary Lunch
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:20261130-lunch-WolfLakeElementary@mealviewer
-DTSTAMP:20261206T174357Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Lunch: Breaded Chicken Nuggets\, PBJ\, 2.6 oz & Cheese
-DESCRIPTION:Entrees\n  - Breaded Chicken Nuggets\n  - PBJ\, 2.6 oz & Cheese
- \n\nVegetables\n  - Potatoes\, Mashed\n  - Peas & Carrots\n\nFruits\n  - A
- pple Juice\n  - Fresh DoD Apple\n\nMilk\n  - Assorted Milk
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261201-lunch-WolfLakeElementary@mealviewer
-DTSTAMP:20261206T174357Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Lunch: Turkey Barbacoa Birria Nachos w/shredded cheese\, Yogurt\, C
- heese\, w/ Banana Bread Plate
-DESCRIPTION:Entrees\n  - Turkey Barbacoa Birria Nachos w/shredded cheese\n 
-  - Yogurt\, Cheese\, w/ Banana Bread Plate\n\nVegetables\n  - Pinto Beans\
- , 1/2 cup\n  - Salsa Dipping Cup\n\nFruits\n  - Mixed Berry Fruit Cup\n\nM
- ilk\n  - Assorted Milk
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261202-lunch-WolfLakeElementary@mealviewer
-DTSTAMP:20261206T174357Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Lunch: Buttermilk Pancakes w/ Turkey Sausage\, Egg\, Muffin\, Chees
- e\, & Apples Box
-DESCRIPTION:Entrees\n  - Buttermilk Pancakes w/ Turkey Sausage\n  - Egg\, M
- uffin\, Cheese\, & Apples Box\n\nVegetables\n  - Tater Tots\n  - Coleslaw\
- n\nFruits\n  - Fresh Apple Slices\n\nMilk\n  - Assorted Milk
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261203-lunch-WolfLakeElementary@mealviewer
-DTSTAMP:20261206T174357Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Lunch: Spaghetti w/ Meatballs\, Grilled Chicken Breast Salad
-DESCRIPTION:Entrees\n  - Spaghetti w/ Meatballs\n  - Grilled Chicken Breast
-  Salad\n  - Mac and Cheese\n\nBreads/Grains\n  - Cheddar Goldfish Crackers
- \n\nVegetables\n  - Garlic Spinach\n  - Garden Side Salad\n\nFruits\n  - B
- anana\, fresh\n\nMilk\n  - Assorted Milk
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261204-lunch-WolfLakeElementary@mealviewer
-DTSTAMP:20261206T174357Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Lunch: Four Cheese Pizza Slice\, Bento Box w/Pepperoni\, Cheese\, M
- arinara\, Flatbread
-DESCRIPTION:Entrees\n  - Four Cheese Pizza Slice\n  - Bento Box w/Pepperoni
- \, Cheese\, Marinara\, Flatbread\n  - 6" Personal Cheese Pizza\n\nBreads/G
- rains\n  - Cheddar Goldfish Crackers\n\nVegetables\n  - Marinara Dipping S
- auce Cup\n  - Fresh Broccoli Dippers with Ranch Dressing\n\nFruits\n  - Fr
- esh Apple Slices\n\nMilk\n  - Assorted Milk
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:20261207-lunch-WolfLakeElementary@mealviewer
-DTSTAMP:20261206T174357Z
+DTSTAMP:20261207T223919Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
-SUMMARY:Lunch: Hummus Cup with Cheese & Corn Tortilla Chips
-DESCRIPTION:Entrees\n  - Hummus Cup with Cheese & Corn Tortilla Chips\n\nVe
- getables\n  - Mango Splash Vegetable Juice\n  - Carrot Dippers with Ranch 
- Dressing\n\nFruits\n  - Mixed Berry Fruit Cup\n\nMilk\n  - Assorted Milk
+SUMMARY:Lunch: Hummus Cup with Cheese & Corn Tortilla Chips\, Grilled Chees
+ e Sandwich
+DESCRIPTION:Entrees\n  - Hummus Cup with Cheese & Corn Tortilla Chips\n  - 
+ Grilled Cheese Sandwich\n\nVegetables\n  - Mango Splash Vegetable Juice\n 
+  - Carrot Dippers with Ranch Dressing\n\nFruits\n  - Mixed Berry Fruit Cup
+ \n\nMilk\n  - Assorted Milk
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261208-lunch-WolfLakeElementary@mealviewer
-DTSTAMP:20261206T174357Z
+DTSTAMP:20261207T223919Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Lunch: Sofrito Roasted Drumstick\, Yogurt & Cheese Cool Pack
@@ -93,7 +33,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261209-lunch-WolfLakeElementary@mealviewer
-DTSTAMP:20261206T174357Z
+DTSTAMP:20261207T223919Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Lunch: Seasonal Shaped Nuggets\, Popcorn Chicken Salad
@@ -104,7 +44,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261210-lunch-WolfLakeElementary@mealviewer
-DTSTAMP:20261206T174357Z
+DTSTAMP:20261207T223919Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Lunch: Cheeseburger\, Hamburger\, 2.0 oz
@@ -115,7 +55,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261211-lunch-WolfLakeElementary@mealviewer
-DTSTAMP:20261206T174357Z
+DTSTAMP:20261207T223919Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Lunch: Stuffed Cheesy Breadstick\, Turkey & American on Bun
@@ -127,7 +67,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261214-lunch-WolfLakeElementary@mealviewer
-DTSTAMP:20261206T174357Z
+DTSTAMP:20261207T223919Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Lunch: Empanada\, Chicken Enchilada\, Calzone\, Cheeseburger
@@ -140,7 +80,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261215-lunch-WolfLakeElementary@mealviewer
-DTSTAMP:20261206T174357Z
+DTSTAMP:20261207T223919Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Lunch: Cuban Style Mojo Pork\, PBJ\, 2.6 oz & Cheese
@@ -154,7 +94,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261216-lunch-WolfLakeElementary@mealviewer
-DTSTAMP:20261206T174357Z
+DTSTAMP:20261207T223919Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Lunch: Turkey Sausage Patty\, Scrambled Eggs and Croissant\, Scramb
@@ -168,7 +108,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261217-lunch-WolfLakeElementary@mealviewer
-DTSTAMP:20261206T174357Z
+DTSTAMP:20261207T223919Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Lunch: Holiday Turkey Slices\, PBJ\, 2.6 oz & Cheese
@@ -182,7 +122,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261218-lunch-WolfLakeElementary@mealviewer
-DTSTAMP:20261206T174357Z
+DTSTAMP:20261207T223919Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Lunch: Four Cheese Pizza Slice\, Four Cheese Pepperoni Slice
@@ -195,7 +135,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20270105-lunch-WolfLakeElementary@mealviewer
-DTSTAMP:20261206T174357Z
+DTSTAMP:20261207T223919Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Lunch: Turkey Barbacoa Birria Soft Tacos w/shredded chees\, Turkey 
@@ -206,6 +146,19 @@ DESCRIPTION:Entrees\n  - Turkey Barbacoa Birria Soft Tacos w/shredded chees
  o Beans\, 1/2 cup\n  - Salsa Dipping Cup\n  - Pinto Beans\n\nFruits\n  - S
  trawberry Cup\n  - Peach Cup\n  - Mixed Berry Fruit Cup\n  - Diced Peach C
  up\n  - Applesauce 4.5 oz\n\nMilk\n  - Assorted Milk
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-lunch-WolfLakeElementary@mealviewer
+DTSTAMP:20261207T223919Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Lunch: Grilled Cheese Sandwich\, Buttermilk Pancakes w/ Turkey Saus
+ age
+DESCRIPTION:Entrees\n  - Grilled Cheese Sandwich\n  - Buttermilk Pancakes w
+ / Turkey Sausage\n  - Egg\, Muffin\, Cheese\, & Apples Box\n\nVegetables\n
+   - Tater Tots\n  - Peas & Carrots\n\nFruits\n  - Fresh Tangerine\n  - Fre
+ sh Apple Slices\n  - Red Delicious Apple\n\nMilk\n  - Assorted Milk
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
